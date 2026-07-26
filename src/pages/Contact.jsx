@@ -1,8 +1,16 @@
+import ContactBanner from "../components/ContactBanner";
+import ContactInfo from "../components/ContactInfo";
+import ContactForm from "../components/ContactForm";
+import ContactMap from "../components/ContactMap";
+
 function Contact() {
   return (
-    <div>
-      <h1>Contact Us</h1>
-    </div>
+    <>
+      <ContactBanner />
+      <ContactInfo />
+      <ContactForm />
+      <ContactMap />
+    </>
   );
 }
 
